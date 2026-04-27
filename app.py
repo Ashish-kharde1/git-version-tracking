@@ -8,7 +8,7 @@ def home():
 
 @app.route('/about')
 def about():
-    return "This is my Flask app!"
+    return "This is my Flask app for exam!"
 
 if __name__ == '__main__':
     app.run(debug=True)
